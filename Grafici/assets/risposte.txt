@@ -1,0 +1,10 @@
+1/x
+cosx
+log(1/x)
+log(X)
+radice 3 di x
+radice 2 di x
+senx
+tanx
+x cubo
+x quadro

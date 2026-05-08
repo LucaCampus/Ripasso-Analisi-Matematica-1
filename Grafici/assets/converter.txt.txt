@@ -1,0 +1,10 @@
+1 = 1/x
+2 = cosx
+3 = log(1/x)
+4 = log(X)
+5 = radice 3 di x
+6 = radice 2 di x
+7 = senx
+8 = tanx
+9 = x cubo
+10 = x quadro
