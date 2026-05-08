@@ -28,8 +28,8 @@ L’obiettivo è allenare l’intuizione visiva e la capacità di collegare form
 
 ## Data del progetto
 
-* **Sviluppo originale:** 2023
-* **Pubblicazione su GitHub:** 2026
+* **Sviluppo originale:** 03/2023
+* **Pubblicazione su GitHub:** 05/2026
 
 Questo repository è stato caricato successivamente rispetto alla sua creazione originale.
 
